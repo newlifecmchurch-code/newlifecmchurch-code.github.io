@@ -1,0 +1,24 @@
+CADASTRO DE MEMBROS — NEW LIFE CHRISTIAN MISSIONARY CHURCH
+
+ARQUIVOS
+- index.html: formulário responsivo para celular, tablet e laptop.
+- newlife-logo.png: logotipo extraído do material fornecido.
+- gerar-qrcode.html: gerador de QR Code após a publicação.
+
+COMO PUBLICAR E OBTER UM LINK
+1. Publique toda esta pasta em um serviço de hospedagem estática, como Netlify Drop, GitHub Pages ou hospedagem do site da igreja.
+2. O serviço fornecerá um link público (ex.: https://...netlify.app).
+3. Abra o link e faça um primeiro envio de teste.
+4. O serviço FormSubmit enviará uma mensagem de ativação para newlifecmchurch@gmail.com. Abra o e-mail e confirme a ativação.
+5. Faça um segundo teste e confirme que a inscrição chegou ao e-mail.
+
+COMO GERAR O QR CODE
+1. Abra gerar-qrcode.html em um navegador conectado à internet.
+2. Cole o link público do formulário.
+3. Clique em “Gerar QR Code” e salve a imagem.
+
+IMPORTANTE
+- O formulário usa FormSubmit.co como serviço intermediário para enviar as respostas por e-mail.
+- Não publique listas de membros ou respostas recebidas.
+- Restrinja o acesso ao e-mail da igreja e ative autenticação em dois fatores.
+- Para armazenar dados de forma mais estruturada e com controle institucional, considere migrar depois para Google Forms/Google Sheets ou um sistema de gestão de igrejas.

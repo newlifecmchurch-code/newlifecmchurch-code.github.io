@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Cadastro de membros da New Life Christian Missionary Church">
+  <title>Cadastro de Membros | New Life Christian Missionary Church</title>
+  <style>
+    :root{--navy:#0b1b49;--gold:#c6a15b;--bg:#f4f6fb;--card:#fff;--text:#172033;--muted:#667085;--border:#d8deea;--danger:#a51d2d;--focus:#2366d1}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+    .skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.75rem;z-index:10}
+    header{background:linear-gradient(135deg,var(--navy),#173a83);color:#fff;border-bottom:5px solid var(--gold)}
+    .hero{max-width:980px;margin:auto;padding:1.25rem;display:flex;align-items:center;gap:1.2rem}.logo{width:150px;max-width:34vw;height:auto;background:#fff;border-radius:8px}.hero h1{font-size:clamp(1.55rem,4vw,2.45rem);margin:0 0 .35rem}.verse{margin:0;max-width:720px;font-size:clamp(.95rem,2.4vw,1.08rem)}
+    main{max-width:980px;margin:1.25rem auto 3rem;padding:0 1rem}.notice,.card{background:var(--card);border:1px solid var(--border);border-radius:14px;box-shadow:0 8px 24px rgba(11,27,73,.06)}.notice{padding:1rem 1.1rem;margin-bottom:1rem}.notice p{margin:.2rem 0}.required{color:var(--danger)}
+    form{display:grid;gap:1rem}.card{padding:clamp(1rem,3vw,1.5rem)}fieldset{border:0;padding:0;margin:0}legend{font-size:1.25rem;font-weight:750;color:var(--navy);padding:0;margin-bottom:1rem;width:100%;border-bottom:2px solid #edf0f7;padding-bottom:.55rem}
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:1rem}.field{grid-column:span 12}.half{grid-column:span 6}.third{grid-column:span 4}.two-thirds{grid-column:span 8}
+    label{display:block;font-weight:650;margin-bottom:.35rem}input,select,textarea{width:100%;font:inherit;color:inherit;background:#fff;border:1.5px solid var(--border);border-radius:9px;padding:.78rem .85rem;min-height:46px}textarea{min-height:100px;resize:vertical}input:focus,select:focus,textarea:focus,button:focus{outline:3px solid rgba(35,102,209,.24);border-color:var(--focus)}.hint{font-size:.86rem;color:var(--muted);margin:.3rem 0 0}.checks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}.check{display:flex;gap:.55rem;align-items:flex-start;padding:.7rem;border:1px solid var(--border);border-radius:9px}.check input{width:1.15rem;height:1.15rem;min-height:0;margin-top:.15rem}.check label{margin:0;font-weight:500}
+    .child{border:1px dashed #aeb9cf;border-radius:12px;padding:1rem;margin-top:.8rem;background:#fafbfe}.child-head{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.8rem}.child-title{font-weight:750;color:var(--navy)}
+    button{font:inherit;font-weight:700;border-radius:9px;padding:.8rem 1rem;cursor:pointer}.btn-add{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}.btn-remove{background:#fff;color:var(--danger);border:1px solid #e3a9b0;padding:.5rem .7rem}.submit{width:100%;border:0;background:var(--navy);color:#fff;font-size:1.08rem;min-height:52px}.submit:hover{background:#132b68}.consent{display:flex;gap:.65rem;align-items:flex-start}.consent input{width:1.2rem;height:1.2rem;min-height:0;margin-top:.2rem}.footer{text-align:center;color:var(--muted);font-size:.88rem;margin-top:1rem}
+    .honeypot{display:none!important}
+    @media(max-width:700px){.hero{align-items:flex-start}.logo{width:105px}.half,.third,.two-thirds{grid-column:span 12}.checks{grid-template-columns:1fr}.card{border-radius:10px}.hero{padding:1rem}.verse{font-size:.92rem}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<a class="skip" href="#formulario">Ir para o formulário</a>
+<header>
+  <div class="hero">
+    <img class="logo" src="newlife-logo.png" alt="Logotipo da New Life Christian Missionary Church">
+    <div><h1>Cadastro de Membros</h1><p class="verse">“Assim, vocês já não são estrangeiros nem forasteiros, mas concidadãos dos santos e membros da família de Deus.” <strong>Efésios 2:19 — NVI</strong></p></div>
+  </div>
+</header>
+<main id="formulario">
+  <section class="notice" aria-label="Orientações"><p>Preencha os dados abaixo. Os campos marcados com <span class="required">*</span> são obrigatórios.</p><p class="hint">Seus dados serão enviados para <strong>newlifecmchurch@gmail.com</strong> e utilizados para administração e cuidado pastoral da igreja.</p></section>
+
+  <form action="https://formsubmit.co/newlifecmchurch@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="Novo Cadastro de Membro — New Life Church">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_autoresponse" value="Recebemos seu cadastro de membro da New Life Christian Missionary Church. Deus abençoe você e sua família!">
+    <input class="honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off">
+
+    <section class="card"><fieldset><legend>1. Dados pessoais</legend><div class="grid">
+      <div class="field two-thirds"><label for="nome">Nome completo <span class="required">*</span></label><input id="nome" name="Nome completo" autocomplete="name" required></div>
+      <div class="field third"><label for="nascimento">Data de nascimento <span class="required">*</span></label><input id="nascimento" name="Data de nascimento" type="date" required></div>
+      <div class="field half"><label for="email">E-mail <span class="required">*</span></label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field half"><label for="telefone">Telefone/WhatsApp <span class="required">*</span></label><input id="telefone" name="Telefone ou WhatsApp" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      <div class="field"><label for="endereco">Endereço</label><input id="endereco" name="Endereço" autocomplete="street-address"></div>
+      <div class="field third"><label for="cidade">Cidade</label><input id="cidade" name="Cidade" autocomplete="address-level2"></div>
+      <div class="field third"><label for="estado">Estado</label><input id="estado" name="Estado" autocomplete="address-level1"></div>
+      <div class="field third"><label for="cep">CEP/ZIP Code</label><input id="cep" name="CEP ou ZIP Code" autocomplete="postal-code"></div>
+      <div class="field half"><label for="idioma">Idioma preferencial</label><select id="idioma" name="Idioma preferencial"><option>Português</option><option>English</option><option>Español</option><option>Outro</option></select></div>
+      <div class="field half"><label for="estado-civil">Estado civil</label><select id="estado-civil" name="Estado civil"><option value="">Selecione</option><option>Solteiro(a)</option><option>Casado(a)</option><option>União estável</option><option>Divorciado(a)</option><option>Viúvo(a)</option><option>Prefiro não informar</option></select></div>
+    </div></fieldset></section>
+
+    <section class="card"><fieldset><legend>2. Cônjuge e pais</legend><div class="grid">
+      <div class="field half"><label for="conjuge">Nome completo do cônjuge</label><input id="conjuge" name="Nome do cônjuge" autocomplete="off"></div>
+      <div class="field half"><label for="nasc-conjuge">Data de nascimento do cônjuge</label><input id="nasc-conjuge" name="Data de nascimento do cônjuge" type="date"></div>
+      <div class="field half"><label for="pai">Nome completo do pai</label><input id="pai" name="Nome do pai"></div>
+      <div class="field half"><label for="nasc-pai">Data de nascimento do pai</label><input id="nasc-pai" name="Data de nascimento do pai" type="date"></div>
+      <div class="field half"><label for="mae">Nome completo da mãe</label><input id="mae" name="Nome da mãe"></div>
+      <div class="field half"><label for="nasc-mae">Data de nascimento da mãe</label><input id="nasc-mae" name="Data de nascimento da mãe" type="date"></div>
+    </div></fieldset></section>
+
+    <section class="card"><fieldset><legend>3. Filhos</legend><p class="hint">Adicione quantos filhos forem necessários, incluindo a data de nascimento.</p><div id="children" aria-live="polite"></div><button class="btn-add" type="button" id="add-child">+ Adicionar filho(a)</button></fieldset></section>
+
+    <section class="card"><fieldset><legend>4. Vida cristã e membresia</legend><div class="grid">
+      <div class="field half"><label for="batizado">É batizado(a) nas águas?</label><select id="batizado" name="Batizado nas águas"><option value="">Selecione</option><option>Sim</option><option>Não</option></select></div>
+      <div class="field half"><label for="data-batismo">Data do batismo</label><input id="data-batismo" name="Data do batismo" type="date"></div>
+      <div class="field half"><label for="igreja-anterior">Igreja anterior</label><input id="igreja-anterior" name="Igreja anterior"></div>
+      <div class="field half"><label for="data-chegada">Data de chegada à New Life</label><input id="data-chegada" name="Data de chegada à New Life" type="date"></div>
+      <div class="field"><label>Áreas de interesse ou atuação</label><div class="checks">
+        <div class="check"><input id="membro" type="checkbox" name="Áreas de interesse" value="Membro"><label for="membro">Membro</label></div>
+        <div class="check"><input id="missoes" type="checkbox" name="Áreas de interesse" value="Missões"><label for="missoes">Missões</label></div>
+        <div class="check"><input id="intercessao" type="checkbox" name="Áreas de interesse" value="Intercessão"><label for="intercessao">Intercessão</label></div>
+        <div class="check"><input id="capelania" type="checkbox" name="Áreas de interesse" value="Capelania"><label for="capelania">Capelania</label></div>
+        <div class="check"><input id="louvor" type="checkbox" name="Áreas de interesse" value="Louvor"><label for="louvor">Louvor</label></div>
+        <div class="check"><input id="infantil" type="checkbox" name="Áreas de interesse" value="Ministério infantil"><label for="infantil">Ministério infantil</label></div>
+        <div class="check"><input id="jovens" type="checkbox" name="Áreas de interesse" value="Jovens"><label for="jovens">Jovens</label></div>
+        <div class="check"><input id="social" type="checkbox" name="Áreas de interesse" value="Ação social"><label for="social">Ação social</label></div>
+        <div class="check"><input id="outro-area" type="checkbox" name="Áreas de interesse" value="Outro"><label for="outro-area">Outro</label></div>
+      </div></div>
+      <div class="field"><label for="pedido">Pedido de oração, observações ou necessidade de cuidado pastoral</label><textarea id="pedido" name="Pedido de oração ou observações"></textarea></div>
+    </div></fieldset></section>
+
+    <section class="card"><fieldset><legend>5. Contato de emergência</legend><div class="grid">
+      <div class="field half"><label for="emergencia-nome">Nome do contato</label><input id="emergencia-nome" name="Contato de emergência — nome"></div>
+      <div class="field half"><label for="emergencia-relacao">Parentesco/relação</label><input id="emergencia-relacao" name="Contato de emergência — relação"></div>
+      <div class="field half"><label for="emergencia-tel">Telefone</label><input id="emergencia-tel" name="Contato de emergência — telefone" type="tel" inputmode="tel"></div>
+    </div></fieldset></section>
+
+    <section class="card"><fieldset><legend>6. Consentimento</legend>
+      <div class="consent"><input id="consentimento" name="Consentimento" type="checkbox" value="Concordo" required><label for="consentimento">Autorizo a New Life Christian Missionary Church a utilizar os dados informados exclusivamente para cadastro, comunicação, organização ministerial e cuidado pastoral, com acesso restrito à liderança autorizada. <span class="required">*</span></label></div>
+      <div class="consent" style="margin-top:.8rem"><input id="comunicacao" name="Autorização para comunicações" type="checkbox" value="Sim"><label for="comunicacao">Autorizo o envio de avisos, mensagens e informações sobre cultos e eventos por e-mail ou WhatsApp.</label></div>
+    </fieldset></section>
+
+    <button class="submit" type="submit">Enviar cadastro</button>
+  </form>
+  <p class="footer">New Life Christian Missionary Church • Formulário de membresia</p>
+</main>
+<script>
+  let childCount = 0;
+  const container = document.getElementById('children');
+  document.getElementById('add-child').addEventListener('click', addChild);
+  function addChild(){
+    childCount++;
+    const box=document.createElement('div'); box.className='child'; box.dataset.child=childCount;
+    box.innerHTML=`<div class="child-head"><span class="child-title">Filho(a) ${childCount}</span><button class="btn-remove" type="button" aria-label="Remover filho ${childCount}">Remover</button></div><div class="grid"><div class="field two-thirds"><label for="child-name-${childCount}">Nome completo</label><input id="child-name-${childCount}" name="Filho ${childCount} — nome completo"></div><div class="field third"><label for="child-birth-${childCount}">Data de nascimento</label><input id="child-birth-${childCount}" name="Filho ${childCount} — data de nascimento" type="date"></div></div>`;
+    box.querySelector('.btn-remove').addEventListener('click',()=>box.remove()); container.appendChild(box); box.querySelector('input').focus();
+  }
+</script>
+</body></html>
